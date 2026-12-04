@@ -15,7 +15,7 @@ public class MainActivity extends AppCompatActivity {
     public static final String EXTRA_NAPRAVA = "com.example.mojitservis.EXTRA_NAPRAVA";
 
     @Override
-    protected void onCreate(Bundle savedInstanceState) {
+    protected void onCreate(Bundle savedInstanceState) {3
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main);
