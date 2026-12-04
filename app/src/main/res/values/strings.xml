@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">MojITServis</string>
+    <string name="header_title">Moj IT servis</string>
+
+    <!-- MainActivity -->
+    <string name="izberite_napravo_naslov">Izberite napravo</string>
+    <string name="izberite_napravo_podnaslov">Za katero napravo potrebujete servis?</string>
+
+    <string name="naprava_racunalnik">Računalnik</string>
+    <string name="naprava_racunalnik_opis">Diagnostika, popravilo ali nadgradnja</string>
+    <string name="cd_racunalnik">Slika računalnika za izbiro servisa računalnika</string>
+
+    <string name="naprava_telefon">Telefon</string>
+    <string name="naprava_telefon_opis">Pregled in odprava napak</string>
+    <string name="cd_telefon">Slika telefona za izbiro servisa telefona</string>
+
+    <string name="naprava_tiskalnik">Tiskalnik</string>
+    <string name="naprava_tiskalnik_opis">Pomoč pri tiskanju in vzdrževanju</string>
+    <string name="cd_tiskalnik">Slika tiskalnika za izbiro servisa tiskalnika</string>
+
+    <string name="kako_poteka_naslov">Kako poteka rezervacija?</string>
+    <string name="kako_poteka_opis">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+
+    <!-- RezervacijaActivity -->
+    <string name="rezervacija_naslov_format">Rezervacija • %1$s</string>
+    <string name="cd_nazaj">Nazaj</string>
+    <string name="cd_izberi_datum">Ikona koledarja za izbiro datuma</string>
+    <string name="cd_izberi_uro">Ikona ure za izbiro časa</string>
+
+    <string name="razdelek_kontaktni_podatki">Kontaktni podatki</string>
+    <string name="razdelek_kontaktni_podatki_opis">Vnesite podatke za rezervacijo termina.</string>
+
+    <string name="oznaka_ime">IME IN PRIIMEK</string>
+    <string name="namig_ime">Ana Novak</string>
+
+    <string name="oznaka_eposta">E-POŠTNI NASLOV</string>
+    <string name="namig_eposta">ana.novak@example.si</string>
+
+    <string name="oznaka_telefon">TELEFON</string>
+    <string name="namig_telefon">031 555 123</string>
+
+    <string name="oznaka_vrsta_posega">VRSTA POSEGA</string>
+    <string-array name="vrste_posega">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+
+    <string name="oznaka_opis_tezave">OPIS TEŽAVE</string>
+    <string name="namig_opis_tezave">Opišite težavo z napravo…</string>
+
+    <string name="razdelek_termin_obiska">Termin obiska</string>
+    <string name="razdelek_termin_obiska_opis">Izberite datum in uro.</string>
+    <string name="oznaka_datum">DATUM</string>
+    <string name="izberite_datum">Izberite datum</string>
+    <string name="oznaka_ura">URA</string>
+    <string name="izberite_uro">Izberite uro</string>
+
+    <string name="razdelek_nacin_kontakta">Način kontakta</string>
+    <string name="razdelek_nacin_kontakta_opis">Izberite želeni način obveščanja.</string>
+    <string name="kontakt_eposta">E-pošta</string>
+    <string name="kontakt_klic">Telefonski klic</string>
+    <string name="kontakt_sms">SMS</string>
+    <string name="toast_nacin_kontakta">Izbran način kontakta: %1$s</string>
+
+    <string name="gumb_potrdi_rezervacijo">POTRDI REZERVACIJO</string>
+
+    <string name="opomba_naslov">Opomba</string>
+    <string name="opomba_besedilo">Rezervacija je demonstracijska, podatki se ne pošiljajo servisu.</string>
+
+    <!-- Validacija -->
+    <string name="napaka_prazno_ime">Vnesite ime in priimek.</string>
+    <string name="napaka_prazna_eposta">Vnesite e-poštni naslov.</string>
+    <string name="napaka_neveljavna_eposta">Vnesite veljaven e-poštni naslov.</string>
+    <string name="napaka_prazen_telefon">Vnesite telefonsko številko.</string>
+    <string name="napaka_prazen_opis">Opišite težavo z napravo.</string>
+    <string name="napaka_manjka_datum">Izberite datum obiska.</string>
+    <string name="napaka_datum_preteklost">Datum obiska ne sme biti v preteklosti.</string>
+    <string name="napaka_manjka_ura">Izberite uro obiska.</string>
+    <string name="napaka_manjka_kontakt">Izberite način kontakta.</string>
+
+    <!-- Potrditveni dialog -->
+    <string name="dialog_naslov">Potrditev zahtevka</string>
+    <string name="dialog_povzetek_format">%1$s • %2$s\n%3$s\n%4$s ob %5$s\nNačin kontakta: %6$s\n\nŽelite potrditi rezervacijo?</string>
+    <string name="dialog_potrdi">POTRDI</string>
+    <string name="dialog_preklici">PREKLIČI</string>
+    <string name="toast_rezervacija_uspesna">Zahtevek za rezervacijo je bil uspešno demonstracijsko oddan.</string>
+</resources>
